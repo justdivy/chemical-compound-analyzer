@@ -1,9 +1,9 @@
-FROM tomcat10.1-jdk17
+FROM tomcat:10.1-jdk17
 
-RUN rm -rf usrlocaltomcatwebapps
+RUN rm -rf /usr/local/tomcat/webapps/*
 
-COPY targetChemicalAnalyzer.war usrlocaltomcatwebappsROOT.war
+COPY target/ChemicalAnalyzer.war /usr/local/tomcat/webapps/ROOT.war
 
 EXPOSE 8080
 
-CMD [catalina.sh, run]
+CMD ["catalina.sh", "run"]
