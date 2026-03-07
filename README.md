@@ -3,16 +3,16 @@
 </h1>
 
 <p align="center">
-Analyze chemical formulas, detect compound names, and calculate molecular weights.
+Analyze chemical formulas, detect compound names, and calculate molecular weight.
 </p>
 
 <p align="center">
 <a href="https://chemical-compound-analyzer.onrender.com/">
-<img src="https://img.shields.io/badge/LIVE-DEMO-green?style=for-the-badge">
+<img src="https://img.shields.io/badge/LIVE-DEMO-green?style=for-the-badge&logo=render">
 </a>
-<a href="https://github.com/justdivy/chemical-compound-analyzer">
-<img src="https://img.shields.io/github/stars/justdivy/chemical-compound-analyzer?style=for-the-badge">
-</a>
+<img src="https://img.shields.io/badge/Java-Backend-red?style=for-the-badge&logo=java">
+<img src="https://img.shields.io/badge/Tomcat-Server-yellow?style=for-the-badge&logo=apache">
+<img src="https://img.shields.io/badge/Maven-Build-blue?style=for-the-badge&logo=apachemaven">
 </p>
 
 ---
@@ -23,35 +23,24 @@ Analyze chemical formulas, detect compound names, and calculate molecular weight
 
 ---
 
-# ✨ Project Preview
+# 📸 Project Preview
 
 ![Preview](preview.png)
 
 ---
 
-# 📌 Features
+# ✨ Features
 
-✅ Analyze chemical formulas  
-✅ Detect full chemical compound name  
-✅ Calculate molecular weight  
-✅ Regex-based formula parsing  
-✅ Java Servlet backend  
-✅ Interactive UI with HTML/CSS/JS  
-✅ Deployed on cloud
-
----
-
-# 🧠 How It Works
-
-1️⃣ User enters a chemical formula  
-2️⃣ Frontend sends request to Servlet  
-3️⃣ Java Regex parses chemical elements  
-4️⃣ Atomic weights are calculated  
-5️⃣ Result is displayed in a dynamic table
+✔ Chemical formula analysis  
+✔ Detect compound names automatically  
+✔ Calculate molecular weight  
+✔ Regex based chemical parsing  
+✔ Clean animated UI  
+✔ Cloud deployed application  
 
 ---
 
-# 🛠 Tech Stack
+# ⚙️ Tech Stack
 
 ### Frontend
 - HTML5
@@ -68,5 +57,19 @@ Analyze chemical formulas, detect compound names, and calculate molecular weight
 ### Deployment
 - Docker
 - Render
+
+---
+
+# 🧠 How It Works
+
+1️⃣ User enters chemical formula  
+
+2️⃣ Form sends request to servlet  
+
+3️⃣ Java Regex parses chemical elements  
+
+4️⃣ Molecular weight is calculated  
+
+5️⃣ Results are displayed dynamically  
 
 ---
