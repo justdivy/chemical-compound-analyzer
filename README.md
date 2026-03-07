@@ -25,7 +25,7 @@ Analyze chemical formulas, detect compound names, and calculate molecular weight
 
 # ✨ Project Preview
 
-![Animation](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3g5OGU5c3J0b3JvN2w0YWxkaG02M29xb2VwbW9xZ3F2dHhtcGoxZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/coxQHKASG60HrHtvkt/giphy.gif)
+![Preview](images/preview.png)
 
 ---
 
