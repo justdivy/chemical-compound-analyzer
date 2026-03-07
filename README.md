@@ -70,5 +70,3 @@ Analyze chemical formulas, detect compound names, and calculate molecular weight
 - Render
 
 ---
-
-# 📂 Project Structure
