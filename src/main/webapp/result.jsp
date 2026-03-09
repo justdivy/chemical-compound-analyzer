@@ -27,7 +27,7 @@
                 <h2>Analysis <span>Result</span></h2>
             </div>
 
-            <div class="divider"><span>? COMPOUND DATA ?</span></div>
+            <div class="divider"><span> COMPOUND DATA </span></div>
 
             <div class="info-row">
                 <span class="info-label">Formula</span>
